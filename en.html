@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Song Deng studies data reliability, privacy and cybersecurity in the Energy Internet and emerging power systems."
+    />
+    <meta
+      name="keywords"
+      content="Song Deng, Nanjing University of Posts and Telecommunications, power system data analytics, data security, cybersecurity, data mining"
+    />
+    <title>Song Deng | Nanjing University of Posts and Telecommunications</title>
+    <link rel="stylesheet" href="./styles.css" />
+  <style>.prose p { text-align: left; } .section { scroll-margin-top: 4rem; }</style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="site-name" href="#top">Song Deng</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#biography">Biography</a>
+          <a href="#news">News</a>
+          <a href="#publications">Publications</a>
+          <a href="#projects">Projects</a>
+          <a href="#patents">Patents</a>
+          <a href="#awards">Awards</a>
+          <a href="./" lang="zh-CN" hreflang="zh-CN">中文</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page" id="top">
+      <aside class="profile-card" aria-label="Profile">
+        <img class="portrait" src="./images/profile-photo.png" alt="Portrait of Song Deng" />
+        <h1>Song Deng</h1>
+        
+        <p class="title">Professor · PhD in Engineering</p>
+        <p class="affiliation">Institute of Advanced Technology, Nanjing University of Posts and Telecommunications</p>
+        <div class="quick-links" id="profile-links"></div>
+        <div class="contact-list" id="profile-facts"></div>
+      </aside>
+
+      <div class="content">
+        <section class="section" id="biography">
+          <div class="section-title">
+            <h2>Biography</h2>
+          </div>
+          <div class="prose" id="bio"></div>
+          <div class="metrics" id="metrics" aria-label="Research in numbers"></div>
+        </section>
+
+        <section class="section" id="research">
+          <div class="section-title">
+            <h2>Research Interests</h2>
+          </div>
+          <div class="research-tags" id="research-tags"></div>
+        </section>
+
+        <section class="section" id="news">
+          <div class="section-title">
+            <h2>News</h2>
+          </div>
+          <div class="news-list" id="news-list"></div>
+        </section>
+
+        <section class="section" id="experience">
+          <div class="section-title">
+            <h2>Experience</h2>
+          </div>
+          <div class="timeline" id="experience-list"></div>
+        </section>
+
+        <section class="section" id="publications">
+          <div class="section-title with-tools">
+            <div>
+              <h2>Selected Publications</h2>
+            </div>
+            <div class="publication-tools">
+              <input id="publication-search" type="search" aria-label="Search publications" placeholder="Search by title, author, journal or year" />
+              <div class="year-filters" id="year-filters"></div>
+            </div>
+          </div>
+          <ol class="publication-list" id="publication-list"></ol>
+        </section>
+
+        <section class="section" id="projects">
+          <div class="section-title">
+            <h2>Research Projects</h2>
+          </div>
+          <div class="compact-list" id="project-list"></div>
+        </section>
+
+        <section class="section" id="patents">
+          <div class="section-title">
+            <h2>Patents</h2>
+          </div>
+          <div class="compact-list" id="patent-list"></div>
+        </section>
+
+        <section class="section" id="services">
+          <div class="section-title">
+            <h2>Academic Service</h2>
+          </div>
+          <div class="service-list" id="service-list"></div>
+        </section>
+
+        <section class="section" id="awards">
+          <div class="section-title">
+            <h2>Awards & Standards</h2>
+          </div>
+          <div class="split-list">
+            <div>
+              <h3>Awards</h3>
+              <div class="compact-list" id="award-list"></div>
+            </div>
+            <div>
+              <h3>Standards</h3>
+              <div class="compact-list" id="standard-list"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <span id="contact-line"></span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="./data/profile.js"></script>
+    <script>
+const englishProfile = {
+  "contactLine": "Institute of Advanced Technology, Nanjing University of Posts and Telecommunications · 9 Wenyuan Road, Qixia District, Nanjing, China · dsylc2006@gmail.com · ds16090311@163.com",
+  "summary": {
+    "short": "Song Deng studies data reliability, privacy and cybersecurity in the Energy Internet and emerging power systems.",
+    "long": [
+      "Song Deng is a professor at the Institute of Advanced Technology, Nanjing University of Posts and Telecommunications, where he supervises doctoral and master’s students. His research focuses on reliable data storage, anomaly detection, privacy protection and cyber-physical security in the Energy Internet and emerging power systems.",
+      "He is a senior member of the China Computer Federation (CCF) and a corresponding member of its Technical Committee on Databases. He serves on the council of the Embedded Instrumentation and Systems Technology Branch of the China Instrument and Control Society and on the Information Security Committee of the Jiangsu Institute of Electronics. He is also a member of China’s young experts group for the electric power sector. His editorial appointments include Computers, Materials & Continua, IET Digital Twins and Applications, Cognitive Robotics, and Electric Power Information and Communication Technology. He was selected for the seventh round of Jiangsu Province’s 333 High-Level Talent Development Program.",
+      "Before joining Nanjing University of Posts and Telecommunications in 2014, he worked at the State Grid Electric Power Research Institute and the China Electric Power Research Institute. He completed postdoctoral research at Nanjing University of Posts and Telecommunications. From August 2018 to February 2019, he was a visiting scholar at the University of Louisiana at Lafayette, where he worked with Professor Xindong Wu, a Fellow of both IEEE and AAAS, with support from Jiangsu Province’s overseas study fund.",
+      "He has published more than 50 papers in journals including IEEE Transactions on Services Computing, IEEE Transactions on Industrial Informatics, IEEE Transactions on Intelligent Transportation Systems, IEEE Transactions on Consumer Electronics, ACM Transactions on Internet Technology, Energy, Measurement, Applied Intelligence, Applied Soft Computing, Future Generation Computer Systems, Pattern Recognition Letters, Computers and Electrical Engineering, and Neurocomputing. He is the first-named inventor on 22 granted invention patents."
+    ]
+  },
+  "links": [
+    {
+      "label": "Publications",
+      "href": "#publications"
+    },
+    {
+      "label": "Research projects",
+      "href": "#projects"
+    },
+    {
+      "label": "Google Scholar",
+      "href": "https://scholar.google.com/citations?view_op=search_authors&mauthors=Deng+Song+Nanjing+University+of+Posts+and+Telecommunications&hl=en",
+      "external": true
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/dsylc2006",
+      "external": true
+    }
+  ],
+  "news": [
+    {
+      "period": "2026.06",
+      "tags": [
+        "IEEE TETCI",
+        "Accepted"
+      ],
+      "title": "IEEE Transactions on Emerging Topics in Computational Intelligence has accepted “FedSTAFN: A Secure and Efficient Privacy-Preserving Federated Learning Model for Electricity Theft Detection.”"
+    },
+    {
+      "period": "2026.09",
+      "tags": [
+        "IET Information Security",
+        "Accepted"
+      ],
+      "title": "IEEE Transactions on Emerging Topics in Computational Intelligence has accepted “FedSTAFN: A Secure and Efficient Privacy-Preserving Federated Learning Model for Electricity Theft Detection.”"
+    }
+  ],
+  "researchInterests": [
+    "Power system big data analytics",
+    "Data mining",
+    "Data security",
+    "Cybersecurity",
+    "Energy Internet",
+    "Cyber-physical system security",
+    "Privacy protection and federated learning"
+  ],
+  "facts": [
+    {
+      "label": "Position",
+      "value": "Professor and supervisor of doctoral and master’s students"
+    },
+    {
+      "label": "Affiliation",
+      "value": "Institute of Advanced Technology, Nanjing University of Posts and Telecommunications"
+    },
+    {
+      "label": "Research interests",
+      "value": "Power system big data analytics, Data mining, Data security, Cybersecurity"
+    },
+    {
+      "label": "Provincial appointments",
+      "value": "Seventh round of Jiangsu’s 333 High-Level Talent Development Program. Vice President for Science and Technology under Jiangsu’s Innovation and Entrepreneurship Program."
+    }
+  ],
+  "metrics": [
+    {
+      "value": "50+",
+      "label": "Publications"
+    },
+    {
+      "value": "24",
+      "label": "Projects led"
+    },
+    {
+      "value": "22+",
+      "label": "Patents granted as first-named inventor"
+    },
+    {
+      "value": "7",
+      "label": "Science and technology awards"
+    }
+  ],
+  "experience": [
+    {
+      "period": "Jul 2022–present",
+      "role": "Professor",
+      "place": "Institute of Advanced Technology, Nanjing University of Posts and Telecommunications"
+    },
+    {
+      "period": "Jul 2014–Jul 2022",
+      "role": "Associate Research Fellow",
+      "place": "Institute of Advanced Technology, Nanjing University of Posts and Telecommunications"
+    },
+    {
+      "period": "Aug 2018–Feb 2019",
+      "role": "Visiting Scholar",
+      "place": "University of Louisiana at Lafayette, United States"
+    },
+    {
+      "period": "Nov 2014–Nov 2016",
+      "role": "Postdoctoral Researcher",
+      "place": "Nanjing University of Posts and Telecommunications"
+    },
+    {
+      "period": "May 2012–Jul 2014",
+      "role": "Senior Engineer",
+      "place": "Information and Communications Research Institute, China Electric Power Research Institute"
+    },
+    {
+      "period": "Dec 2009–Apr 2012",
+      "role": "Senior Engineer",
+      "place": "Information and Communications Research Institute, State Grid Electric Power Research Institute"
+    }
+  ],
+  "services": [
+    {
+      "title": "Editorial appointments",
+      "items": [
+        "Computers, Materials & Continua",
+        "IET Digital Twins and Applications",
+        "Cognitive Robotics",
+        "Frontiers in Computational Neuroscience (guest editor)",
+        "Electric Power Information and Communication Technology"
+      ]
+    },
+    {
+      "title": "Peer review",
+      "items": [
+        "IEEE Transactions on Neural Networks and Learning Systems",
+        "IEEE Transactions on Smart Grid",
+        "ACM Transactions on Internet Technology",
+        "IEEE Network",
+        "Applied Soft Computing",
+        "Future Generation Computer Systems",
+        "Proceedings of the CSEE, Power System Technology, Automation of Electric Power Systems, and other journals"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "period": "Jan 2020–Dec 2023",
+      "tags": [
+        "National Natural Science Foundation of China (NSFC), General Program"
+      ],
+      "title": "Assessing data intrusion tolerance and developing reliable storage for the Energy Internet under cyberattack",
+      "note": "51977113 · CNY 570,000 · Completed · Principal investigator"
+    },
+    {
+      "period": "Jan 2023–Dec 2027",
+      "tags": [
+        "NSFC, Major Program subproject"
+      ],
+      "title": "How cyber-physical security risks propagate and evolve in emerging power systems",
+      "note": "62293501 · CNY 706,000 · Ongoing · Subproject lead"
+    },
+    {
+      "period": "Jan 2016–Dec 2018",
+      "tags": [
+        "NSFC, Young Scientists Fund"
+      ],
+      "title": "Optimizing data transmission and intelligent filtering in active distribution networks",
+      "note": "51507084 · CNY 180,000 · Completed · Principal investigator"
+    },
+    {
+      "period": "May 2016–Dec 2017",
+      "tags": [
+        "China Postdoctoral Science Foundation"
+      ],
+      "title": "Secure and efficient data transmission and filtering in active distribution networks",
+      "note": "2016M591890 · CNY 50,000 · Completed · Principal investigator"
+    },
+    {
+      "period": "Jun 2024–Dec 2025",
+      "tags": [
+        "State Grid Zhejiang Jiaxing Power Supply Company"
+      ],
+      "title": "Protecting critical power system data on intelligent unmanned inspection terminals",
+      "note": "SGZJJXI0JCJS2400677 · CNY 1,707,000 · Ongoing · Principal investigator"
+    },
+    {
+      "period": "Oct–Dec 2024",
+      "tags": [
+        "State Grid Hebei Information and Communication Company"
+      ],
+      "title": "A support system for high-precision anomaly detection and data recovery in emerging power systems",
+      "note": "SGHEXT00DDXX2400243 · CNY 258,000 · Ongoing · Principal investigator"
+    },
+    {
+      "period": "Jan 2025–Dec 2026",
+      "tags": [
+        "State Grid Ningxia Electric Power"
+      ],
+      "title": "Intrusion-tolerant data recovery for emerging power systems",
+      "note": "2024AAC02086 · CNY 160,000 · Ongoing · Principal investigator"
+    },
+    {
+      "period": "Sep–Dec 2025",
+      "tags": [
+        "State Grid Hebei Information and Communication Company"
+      ],
+      "title": "AI-assisted analysis of cybersecurity alerts and autonomous response in power system monitoring and control",
+      "note": "SGHEXT00DDWT2500137 · CNY 273,000 · Ongoing · Principal investigator"
+    },
+    {
+      "period": "Oct 2020–Jan 2022",
+      "tags": [
+        "Ministry of Industry and Information Technology, Pilot Demonstration Project"
+      ],
+      "title": "Development and demonstration of a platform for energy big data",
+      "note": "Ministry document [2020] No. 47 · Subproject lead"
+    },
+    {
+      "period": "Dec 2017–Dec 2019",
+      "tags": [
+        "Suzhou Gusu Talent Program"
+      ],
+      "title": "Secure access for end devices and secure data transmission in electricity production",
+      "note": "CNY 1,000,000 · Completed · Principal investigator"
+    }
+  ],
+  "patents": [
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Secure and efficient transmission of big data in active distribution networks using content filtering and multiple agents (ZL201510346594.6)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Distribution network fault diagnosis using big data: method and system (ZL201710159906.1)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Identifying bad data in active distribution networks (ZL201810010271.3)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Game-theoretic optimization of secure and efficient data transmission in active distribution networks (ZL201810014390.6)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Integrating distribution network big data across multiple temporal dimensions (ZL201710144803.8)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Controlling the spread of information security risks using an epidemic model: method and device (ZL201810035084.0)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Detecting vulnerabilities using an attack graph: system, method and storage medium (ZL201910383135.3)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Identifying anomalous smart grid data using gene expression programming (GEP) optimization (ZL202010112678.4)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Ensemble forecasting of medium- and long-term electricity demand using cloud computing: system and method (ZL202010118797.0)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Mining electricity theft patterns in customer load data through analysis of complex user behavior: system and method (ZL202010084063.5)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Short-term power system load forecasting using XGBoost with GEP-based parameter optimization (ZL202010096168.2)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Detecting malicious data injection in power grids using GEP-CNN (ZL202010143003.6)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Reliable storage of Energy Internet data in the presence of attacks (ZL202011344926.4)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Detecting and correcting abnormal load data through model optimization: method and system (ZL202011278587.4)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Intelligent photovoltaic power forecasting using two-level optimization (ZL202310186570.3)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Soft recovery of electricity consumption data in the Energy Internet under attack: method, equipment and medium (ZL202311341233.3)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Detecting insulator defects in rainy weather using improved MS-PReNet and GAM-YOLOv7 (ZL202311426256.4)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Assessing power grid security risks using privacy-preserving computation (ZL202410226608.X)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "A neural network for text annotation and its annotation method (ZL202110653794.1)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Adaptive, game-theoretic intrusion response for data services under attack: system and method (ZL202410303722.8)"
+    },
+    {
+      "tags": [
+        "Granted"
+      ],
+      "title": "Detecting electricity theft in smart grids using privacy-enhanced federated learning (ZL202510397520.9)"
+    }
+  ],
+  "awards": [
+    {
+      "tags": [
+        "Beijing Science and Technology Award, Third Prize"
+      ],
+      "title": "Trusted computing for secure data access and transmission in the electric power Internet of Things",
+      "note": "December 2014"
+    },
+    {
+      "tags": [
+        "Beijing Science and Technology Award, Second Prize"
+      ],
+      "title": "Secure access at network boundaries in smart grids",
+      "note": "January 2014"
+    },
+    {
+      "tags": [
+        "State Grid Science and Technology Progress Award, Second Prize"
+      ],
+      "title": "Information security technologies for interactive smart grid applications",
+      "note": "December 2013"
+    },
+    {
+      "tags": [
+        "Outstanding Achievement in Electric Power Informatization, First Prize"
+      ],
+      "title": "Information security architecture and protection technologies for smart grids",
+      "note": "November 2013"
+    },
+    {
+      "tags": [
+        "Bagui Artificial Intelligence Science and Technology Award, Third Prize"
+      ],
+      "title": "Theory and algorithms for gene expression programming in complex environments",
+      "note": "June 2021"
+    },
+    {
+      "tags": [
+        "State Grid Jiangsu Electric Power Science and Technology Progress Award, Third Prize"
+      ],
+      "title": "Intelligent analysis, processing and protection of distribution network big data",
+      "note": "September 2021"
+    },
+    {
+      "tags": [
+        "Jiangsu Electrical Engineering Science and Technology Award, Second Prize"
+      ],
+      "title": "Intelligent analysis, processing and protection of distribution network big data",
+      "note": "September 2021"
+    }
+  ],
+  "standards": [
+    {
+      "tags": [
+        "Association standard"
+      ],
+      "title": "Technical specification for coordinated decision-making and control of secure data transmission in active distribution network energy management systems",
+      "note": "China Association for the Promotion of International Science and Technology · December 2023"
+    },
+    {
+      "tags": [
+        "Association standard"
+      ],
+      "title": "Functional specification for an event-triggered data editor for power systems",
+      "note": "China Association for the Promotion of International Science and Technology · December 2023"
+    },
+    {
+      "tags": [
+        "Enterprise standard"
+      ],
+      "title": "Security protection scheme for smart terminals in the electric power Internet of Things",
+      "note": "State Grid Corporation of China · July 2013"
+    },
+    {
+      "tags": [
+        "Enterprise standard"
+      ],
+      "title": "Specification for secure terminal access and transmission in the electric power Internet of Things",
+      "note": "State Grid Corporation of China · July 2013"
+    }
+  ]
+};
+englishProfile.metrics.forEach((metric, index) => {
+  metric.value = window.PROFILE.metrics[index]?.value ?? metric.value;
+});
+const citationTranslations = {
+  "邓松，蔡清媛，高昆仑，张建堂，饶玮，朱力鹏": "Song Deng, Qingyuan Cai, Kunlun Gao, Jiantang Zhang, Wei Rao, Lipeng Zhu",
+  "基于函数挖掘的能源信息物理系统数据安全风险识别算法": "Identifying data security risks in energy cyber-physical systems through function mining",
+  "中国电力,": "Electric Power (in Chinese),",
+  "邓松，张建堂，祝展望": "Song Deng, Jiantang Zhang, Zhanwang Zhu",
+  "网络攻击下能源互联网数据容侵评估技术综述": "A review of methods for assessing data intrusion tolerance in the Energy Internet under cyberattack",
+  "电力信息与通信技术,": "Electric Power Information and Communication Technology (in Chinese),"
+};
+const tagTranslations = { "中文核心": "Chinese Core Journal", "科技核心": "Chinese Core Journal of Science and Technology" };
+englishProfile.publications = window.PROFILE.publications.map((paper) => {
+  let citation = paper.citationEn || paper.citation;
+  for (const [original, translation] of Object.entries(citationTranslations)) {
+    citation = citation.replace(original, translation);
+  }
+  const tags = (paper.tagsEn || paper.tags || []).map((tag) => tagTranslations[tag] || tag);
+  return { ...paper, citation, tags };
+});
+window.PROFILE = englishProfile;
+</script>
+    <script src="./script.js"></script>
+    <script>document.querySelector("#year-filters button").textContent = "All";</script>
+  </body>
+</html>
+
